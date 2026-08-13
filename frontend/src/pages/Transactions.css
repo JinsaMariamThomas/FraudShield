@@ -1,0 +1,144 @@
+.transactions-page {
+  min-height: 100vh;
+  padding: 40px;
+  background: #f5f7fb;
+}
+
+.transactions-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.transactions-header h1 {
+  margin: 15px 0 5px;
+  font-size: 32px;
+}
+
+.transactions-header p {
+  margin: 0;
+  color: #667085;
+}
+
+.back-button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  color: #344054;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.analyze-button {
+  border: none;
+  border-radius: 8px;
+  padding: 12px 20px;
+  background: #111827;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.transactions-card {
+  background: white;
+  border-radius: 14px;
+  padding: 25px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+.transactions-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.transactions-card-header h2 {
+  margin: 0;
+}
+
+.transactions-card-header span {
+  color: #667085;
+}
+
+.table-container {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid #eaecf0;
+  white-space: nowrap;
+}
+
+th {
+  color: #667085;
+  font-size: 13px;
+  text-transform: uppercase;
+}
+
+td {
+  color: #344054;
+}
+
+.prediction,
+.status {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.prediction.fraud,
+.status.blocked {
+  background: #fee4e2;
+  color: #b42318;
+}
+
+.prediction.suspicious,
+.status.review {
+  background: #fef0c7;
+  color: #b54708;
+}
+
+.prediction.legitimate,
+.status.safe {
+  background: #dcfae6;
+  color: #027a48;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 70px 20px;
+  color: #667085;
+}
+
+.empty-icon {
+  font-size: 45px;
+  margin-bottom: 15px;
+}
+
+.empty-state h3 {
+  color: #344054;
+  margin-bottom: 8px;
+}
+
+.empty-state button {
+  margin-top: 15px;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 20px;
+  background: #111827;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+}

@@ -1,0 +1,144 @@
+.alerts-page {
+  min-height: 100vh;
+  padding: 40px;
+  background: #f5f7fb;
+}
+
+.alerts-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.alerts-header h1 {
+  margin: 15px 0 5px;
+  font-size: 32px;
+}
+
+.alerts-header p {
+  margin: 0;
+  color: #667085;
+}
+
+.back-button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  color: #344054;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.analyze-button {
+  border: none;
+  border-radius: 8px;
+  padding: 12px 20px;
+  background: #111827;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.alerts-card {
+  background: white;
+  border-radius: 14px;
+  padding: 25px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+.alerts-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.alerts-card-header h2 {
+  margin: 0;
+}
+
+.alerts-card-header span {
+  color: #667085;
+}
+
+.alerts-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.alert-item {
+  display: flex;
+  gap: 18px;
+  padding: 20px;
+  border: 1px solid #eaecf0;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.alert-icon {
+  font-size: 30px;
+}
+
+.alert-details {
+  flex: 1;
+}
+
+.alert-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.alert-title-row h3 {
+  margin: 0;
+  color: #344054;
+}
+
+.alert-details p {
+  color: #667085;
+  margin: 8px 0 15px;
+}
+
+.alert-status {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.alert-status.blocked {
+  background: #fee4e2;
+  color: #b42318;
+}
+
+.alert-status.review {
+  background: #fef0c7;
+  color: #b54708;
+}
+
+.alert-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  color: #475467;
+  font-size: 14px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 70px 20px;
+  color: #667085;
+}
+
+.empty-icon {
+  font-size: 45px;
+  margin-bottom: 15px;
+}
+
+.empty-state h3 {
+  color: #344054;
+  margin-bottom: 8px;
+}
